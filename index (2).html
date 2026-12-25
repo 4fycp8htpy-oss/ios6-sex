@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iOS 6 Sex</title>
+
+<style>
+* {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #cdd2db;
+    background-image: -webkit-linear-gradient(
+        left, #cdd2db 50%, #d2d7df 50%
+    );
+    background-size: 7px 100%;
+    color: #222;
+}
+
+/* iOS 6 Navigation Bar */
+
+.header {
+    height: 44px;
+    line-height: 43px;
+    text-align: center;
+    font-size: 21px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 -1px 0 #40536d;
+    background: #8196b1;
+    background: -webkit-linear-gradient(
+        top,
+        #b4c3d6 0%,
+        #8b9fb9 49%,
+        #7b91ae 50%,
+        #587397 100%
+    );
+    border-top: 1px solid #e5ebf2;
+    border-bottom: 1px solid #435a78;
+    -webkit-box-shadow: 0 1px 3px #999;
+    box-shadow: 0 1px 3px #999;
+}
+
+/* Search Bar */
+
+.search-bar {
+    padding: 8px 10px;
+    background: #c4cdd9;
+    background: -webkit-linear-gradient(
+        top, #e0e4e9, #b3bfce
+    );
+    border-bottom: 1px solid #9ca9ba;
+}
+
+.search-wrapper {
+    position: relative;
+}
+
+.search-icon {
+    position: absolute;
+    top: 7px;
+    left: 10px;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #888;
+    border-radius: 50%;
+}
+
+.search-icon:after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 2px;
+    background: #888;
+    top: 7px;
+    left: 6px;
+    -webkit-transform: rotate(45deg);
+    transform: rotate(45deg);
+}
+
+#search {
+    display: block;
+    width: 100%;
+    height: 26px;
+    margin: 0;
+    padding: 0 12px 0 30px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    background: #fff;
+    border: 1px solid #929ca8;
+    border-radius: 15px;
+    -webkit-appearance: none;
+    -webkit-box-shadow: inset 0 2px 3px #bbb;
+    box-shadow: inset 0 2px 3px #bbb;
+    outline: none;
+}
+
+/* Files */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.section-title {
+    margin: 6px 8px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #4c566c;
+    text-shadow: 0 1px 0 #fff;
+}
+
+.file-list {
+    background: #fff;
+    border: 1px solid #a1a7b0;
+    border-radius: 10px;
+    overflow: hidden;
+    -webkit-box-shadow: 0 1px 1px #fff;
+    box-shadow: 0 1px 1px #fff;
+}
+
+.file {
+    display: table;
+    width: 100%;
+    padding: 10px 12px;
+    border-bottom: 1px solid #c6c6c6;
+    min-height: 60px;
+}
+
+.file:last-child {
+    border-bottom: none;
+}
+
+.icon-cell {
+    display: table-cell;
+    width: 42px;
+    vertical-align: middle;
+}
+
+.file-icon {
+    position: relative;
+    width: 29px;
+    height: 37px;
+    border: 1px solid #a6adb7;
+    border-radius: 2px;
+    background: #eee;
+    background: -webkit-linear-gradient(
+        top, #fff, #d9dce0
+    );
+    text-align: center;
+    padding-top: 19px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #7185a0;
+}
+
+.file-icon:after {
+    content: "";
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    width: 10px;
+    height: 10px;
+    background: #c6ced7;
+    border-left: 1px solid #a6adb7;
+    border-bottom: 1px solid #a6adb7;
+}
+
+.file-info {
+    display: table-cell;
+    vertical-align: middle;
+    padding-right: 8px;
+}
+
+.file-name {
+    font-size: 15px;
+    font-weight: bold;
+    word-break: break-word;
+}
+
+.file-size {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #888;
+}
+
+/* Glossy Download Button */
+
+.button-cell {
+    display: table-cell;
+    width: 86px;
+    vertical-align: middle;
+    text-align: right;
+}
+
+.download {
+    display: inline-block;
+    padding: 7px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #405875;
+    text-shadow: 0 1px 0 #fff;
+    border: 1px solid #8999ae;
+    border-radius: 7px;
+    background: #d6dde7;
+    background: -webkit-linear-gradient(
+        top,
+        #ffffff 0%,
+        #e9edf2 49%,
+        #d6dde7 50%,
+        #c0ccdb 100%
+    );
+    -webkit-box-shadow: 0 1px 2px #ccc;
+    box-shadow: 0 1px 2px #ccc;
+}
+
+.download:active {
+    background: #587397;
+    color: #fff;
+    text-shadow: 0 -1px 0 #40536d;
+}
+.toolbar { display: table; width: 100%; margin: 6px 0 10px; }
+.toolbar .section-title { display: table-cell; vertical-align: middle; }
+.toolbar > a { float: right; }
+.status { padding: 14px; color: #555; font-size: 14px; }
+</style>
+</head>
+
+<body>
+
+<div class="header">iOS 6 Sex</div>
+
+<div class="search-bar">
+    <div class="search-wrapper">
+        <span class="search-icon"></span>
+        <input
+            id="search"
+            type="text"
+            placeholder="Search"
+            onkeyup="searchFiles()"
+            oninput="searchFiles()"
+        >
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="toolbar"><div class="section-title">Files</div><a class="download" href="https://github.com/4fycp8htpy-oss/ios6-sex/upload/main/files">Upload / Загрузить</a></div>
+    <div class="file-list" id="files"><div class="status" id="status">Loading...</div></div>
+</div>
+<script>
+var entries = [];
+var list = document.getElementById('files');
+var api = 'https://api.github.com/repos/4fycp8htpy-oss/ios6-sex/contents';
+function message(s) { list.innerHTML = ''; var el = document.createElement('div'); el.className = 'status'; el.textContent = s; list.appendChild(el); }
+function size(n) { return n >= 1048576 ? (n/1048576).toFixed(1)+' MB' : (n/1024).toFixed(1)+' KB'; }
+function cell(parent, cls, value) { var e = document.createElement('div'); e.className = cls; if (value !== undefined) e.textContent = value; parent.appendChild(e); return e; }
+function searchFiles() {
+ var q = document.getElementById('search').value.toLowerCase();
+ list.innerHTML = ''; var count = 0;
+ for (var i=0;i<entries.length;i++) { var f=entries[i]; if(f.name.toLowerCase().indexOf(q)===-1) continue; count++;
+ var row=cell(list,'file'); cell(cell(row,'icon-cell'),'file-icon','IPA'); var info=cell(row,'file-info'); cell(info,'file-name',f.name); cell(info,'file-size',size(f.size));
+ var link=document.createElement('a'); link.className='download'; link.textContent='Download'; var parts=f.path.split('/'); for(var j=0;j<parts.length;j++) parts[j]=encodeURIComponent(parts[j]); link.href='https://4fycp8htpy-oss.github.io/ios6-sex/'+parts.join('/'); if ('download' in link) link.setAttribute('download',f.name); cell(row,'button-cell').appendChild(link);
+ } if(!count) message(q?'No matching files.':'No IPA files yet.');
+}
+function get(path, done) { var xhr=new XMLHttpRequest(); xhr.open('GET',api+path,true); xhr.onreadystatechange=function(){ if(xhr.readyState!==4) return; if(xhr.status===200){try{done(null,JSON.parse(xhr.responseText));}catch(e){done(e);}}else{done(xhr.status);} };  xhr.send(); }
+function add(items){ for(var i=0;i<items.length;i++) if(items[i].type==='file' && /\.ipa$/i.test(items[i].name)) entries.push(items[i]); }
+get('',function(err,items){ if(err){message('Could not load repository files. Try again later.');return;} add(items); var folder=false; for(var i=0;i<items.length;i++) if(items[i].type==='dir' && items[i].name==='files') folder=true; if(folder){get('/files',function(e,data){if(e){message('Could not load files folder.');return;}add(data);searchFiles();});}else searchFiles(); });
+</script>
+</body>
+</html>
